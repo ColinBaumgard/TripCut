@@ -1,0 +1,21 @@
+# GPS tracks: personal, and often too big for GitHub (limit 100 MB per file)
+*.gpx
+
+# tripcut project folders (library, thumbnails, proxies of your own footage)
+tripcut_project/
+tripcut_test/
+tripcut.lock
+
+# old copies of the code: git keeps the history now
+older versions/
+
+# Python
+__pycache__/
+*.pyc
+
+# editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
